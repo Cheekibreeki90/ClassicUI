@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <Root_Element ID="DAOCUi">
 
-<!-- @@ Edited with the DAoC User Interface Editor v1.77b -->
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
 <!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
 
   <!-- Load Chat Font -->
 
-  <Font>
+  <TTFFont>
     <Name>Font_Chat</Name>
-    <File>custom/overp_shadow.tga</File>
-	<antialiased>false</antialiased>
-  </Font>
+    <File>custom/Assets/Fonts/ElvBold.ttf</File>
+    <Height>11</Height>
+    <Antialiased>true</Antialiased>
+    <Hint>2</Hint>
+  </TTFFont>
 
 </Root_Element>
