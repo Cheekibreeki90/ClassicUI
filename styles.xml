@@ -4116,7 +4116,7 @@
         <Name>tab_button</Name>
         <Height>18</Height>
         <Font>
-            <Name>arial9</Name>
+            <Name>button_large</Name>
             <ColorNormal>
                 <R>192</R>
                 <G>192</G>
@@ -20926,8 +20926,8 @@
         <LabelLength>100</LabelLength>
         <ScrollbarTemplate>_c_vscroll_slim_thumb_only</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>0</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
+        <ScrollbarTopOffset>11</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>9</ScrollbarBottomOffset>
         <ScrollbarRightOffset>0</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>_c_dlg_interior_thick</BackgroundTemplate>
