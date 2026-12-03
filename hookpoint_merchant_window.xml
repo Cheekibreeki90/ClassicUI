@@ -41,7 +41,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>_c_window_small</TemplateName>
+            <TemplateName>_c_dlg_lg_notitle</TemplateName>
             <Width>261</Width>
             <Height>296</Height>
         </FullResizeImageDef>

@@ -316,7 +316,7 @@
                 <TopLeft>true</TopLeft>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>_c_dlg_interior_dark</TemplateName>
+            <TemplateName>_c_dlg_interior_thin</TemplateName>
             <Width>190</Width>
             <Height>182</Height>
         </FullResizeImageDef>

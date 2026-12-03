@@ -1011,6 +1011,20 @@
         <ContextTemplateName></ContextTemplateName>
 
 
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
+            <Width>18</Width>
+            <Height>158</Height>
+        </FullResizeImageDef>
+
+
         <LabelDef>
             <Position>
                 <X>-4</X>
@@ -1038,7 +1052,7 @@
             <ControlId>2001</ControlId>
             <Position>
                 <X>4</X>
-                <Y>15</Y>
+                <Y>17</Y>
             </Position>
             <Adaptername></Adaptername>
             <Height>134</Height>

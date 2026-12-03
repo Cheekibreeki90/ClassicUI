@@ -28,44 +28,6 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <!-- HealthbarWidth -->
-
-
-        <!-- HealthbarHeight -->
-
-
-        <StatusBarDef>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <TemplateName>floating_healthbar_23</TemplateName>
-            <AdapterName>summary_player_hits</AdapterName>
-            <Width>380</Width>
-        </StatusBarDef>
-
-
-        <ScalarLabelDef>
-            <Position>
-                <X>8</X>
-                <Y>7</Y>
-            </Position>
-            <FontName>kr</FontName>
-            <Width>25</Width>
-            <Height>16</Height>
-            <MaxCharacters>4</MaxCharacters>
-            <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </Color>
-            <Adapter>summary_player_hits</Adapter>
-            <TextCentered>true</TextCentered>
-            <EndAligned>true</EndAligned>
-        </ScalarLabelDef>
-
-
     </WindowTemplate>
 
 
