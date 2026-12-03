@@ -36,7 +36,7 @@
             </Position>
             <TemplateName>_c_window_small</TemplateName>
             <Width>209</Width>
-            <Height>146</Height>
+            <Height>102</Height>
         </FullResizeImageDef>
 
 
@@ -230,18 +230,6 @@
             <TemplateName>_c_button_large</TemplateName>
             <Label>Info</Label>
             <OnClickEvent>Delve</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>1101</ControlId>
-            <Position>
-                <X>148</X>
-                <Y>30</Y>
-            </Position>
-            <TemplateName>_c_button_large</TemplateName>
-            <Label>Repair</Label>
-            <OnClickEvent>Repair</OnClickEvent>
         </ButtonDef>
 
 
