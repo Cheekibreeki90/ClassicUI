@@ -20965,4 +20965,138 @@
     </ListBoxTemplate>
 
 
+    <StatusBarTemplate>
+        <Name>_c_oj_status</Name>
+        <ForegroundHResizeTemplate>_c_oj_full</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>_c_oj_back</BackgroundHResizeTemplate>
+        <Height>8</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>_c_exp_realm_low</Name>
+        <Height>8</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>9</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>page4_classic</TextureName>
+            <Left>
+                <X>684</X>
+                <Y>993</Y>
+            </Left>
+            <Repeat>
+                <X>705</X>
+                <Y>945</Y>
+            </Repeat>
+            <Right>
+                <X>698</X>
+                <Y>993</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>_c_exp_realm_high</Name>
+        <Height>8</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>9</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>page4_classic</TextureName>
+            <Left>
+                <X>715</X>
+                <Y>999</Y>
+            </Left>
+            <Repeat>
+                <X>705</X>
+                <Y>961</Y>
+            </Repeat>
+            <Right>
+                <X>725</X>
+                <Y>999</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>_c_oj_full</Name>
+        <Height>3</Height>
+        <LeftWidth>1</LeftWidth>
+        <RepeatWidth>88</RepeatWidth>
+        <RightWidth>1</RightWidth>
+        <Texture>
+            <TextureName>page4_classic</TextureName>
+            <Left>
+                <X>704</X>
+                <Y>985</Y>
+            </Left>
+            <Repeat>
+                <X>705</X>
+                <Y>985</Y>
+            </Repeat>
+            <Right>
+                <X>793</X>
+                <Y>985</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>_c_oj_back</Name>
+        <Height>3</Height>
+        <LeftWidth>1</LeftWidth>
+        <RepeatWidth>88</RepeatWidth>
+        <RightWidth>1</RightWidth>
+        <Texture>
+            <TextureName>page4_classic</TextureName>
+            <Left>
+                <X>704</X>
+                <Y>977</Y>
+            </Left>
+            <Repeat>
+                <X>705</X>
+                <Y>977</Y>
+            </Repeat>
+            <Right>
+                <X>793</X>
+                <Y>977</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>_c_exp_realm_bubbles</Name>
+        <ForegroundHResizeTemplate>_c_exp_realm_high</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>_c_exp_realm_low</BackgroundHResizeTemplate>
+        <Height>8</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>_c_float_xp</Name>
+        <TextureName>page4_classic</TextureName>
+        <Size>
+            <X>94</X>
+            <Y>32</Y>
+        </Size>
+        <TopLeft>
+            <X>517</X>
+            <Y>905</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
 </Root_Element>

@@ -31,54 +31,51 @@
         <!-- RP Window -->
 
 
-        <FullResizeImageDef>
-            <ControlId>bg</ControlId>
+        <ImageAreaDef>
             <Position>
-                <X>-6</X>
-                <Y>-6</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
-            <TemplateName>_c_dlg_sm_notitle</TemplateName>
-            <Width>114</Width>
-            <Height>40</Height>
-        </FullResizeImageDef>
+            <TemplateName>_c_float_xp</TemplateName>
+        </ImageAreaDef>
 
 
         <StatusBarDef>
             <ControlId>rp coarse</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>3</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>_witt_statusbar_xp_blue</TemplateName>
+            <TemplateName>_c_exp_realm_bubbles</TemplateName>
             <AdapterName>realm_exp_coarse</AdapterName>
-            <Width>100</Width>
+            <Width>88</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>rp fine</ControlId>
             <Position>
-                <X>0</X>
-                <Y>10</Y>
+                <X>4</X>
+                <Y>24</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>_witt_statusbar_tiny_blue</TemplateName>
+            <TemplateName>_c_oj_status</TemplateName>
             <AdapterName>realm_exp_fine</AdapterName>
-            <Width>100</Width>
+            <Width>86</Width>
         </StatusBarDef>
 
 
         <ScalarLabelDef>
             <Position>
-                <X>16</X>
-                <Y>16</Y>
+                <X>3</X>
+                <Y>0</Y>
             </Position>
-            <FontName>VerdanaBoldGG11px</FontName>
+            <FontName>verd11</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
@@ -95,10 +92,10 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>41</X>
-                <Y>16</Y>
+                <X>27</X>
+                <Y>0</Y>
             </Position>
-            <FontName>VerdanaBoldGG11px</FontName>
+            <FontName>verd11</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
@@ -115,10 +112,10 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>59</X>
-                <Y>16</Y>
+                <X>68</X>
+                <Y>1</Y>
             </Position>
-            <FontName>VerdanaBoldGG11px</FontName>
+            <FontName>verd11</FontName>
             <Width>40</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
@@ -130,6 +127,7 @@
             </Color>
             <Adapter>realm_exp_fine</Adapter>
             <Data>%</Data>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
         </ScalarLabelDef>
 
 
