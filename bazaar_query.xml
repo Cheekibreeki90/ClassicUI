@@ -70,7 +70,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>_c_window_small</TemplateName>
+            <TemplateName>_c_dlg_lg_notitle</TemplateName>
             <Width>252</Width>
             <Height>295</Height>
         </FullResizeImageDef>

@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>dlg_background_2px</TemplateName>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
             <Width>158</Width>
             <Height>15</Height>
         </FullResizeImageDef>

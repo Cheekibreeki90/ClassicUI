@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="ISO-8859-1"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>dlg_background_transparent</TemplateName>
+            <TemplateName>none</TemplateName>
             <Width>102</Width>
             <Height>15</Height>
         </FullResizeImageDef>

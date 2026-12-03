@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>_witt_bg_90</TemplateName>
+            <TemplateName>_c_dlg_lg_notitle</TemplateName>
             <Width>380</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -44,7 +44,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>_witt_bg_100</TemplateName>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
             <Width>380</Width>
             <Height>19</Height>
         </FullResizeImageDef>
@@ -54,7 +54,7 @@
             <ControlId>1100</ControlId>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>0</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -62,7 +62,7 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>_whatisthisfont2</FontName>
+            <FontName>ysabeau16</FontName>
             <Width>380</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
@@ -79,7 +79,7 @@
                 <X>0</X>
                 <Y>131</Y>
             </Position>
-            <TemplateName>_witt_bg_100</TemplateName>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
             <Width>380</Width>
             <Height>19</Height>
         </FullResizeImageDef>
@@ -93,7 +93,7 @@
             <Alignment>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tab_ph</TemplateName>
+            <TemplateName>_c_window_close</TemplateName>
             <Label>EXT</Label>
             <Adapter>ToggleCustom12</Adapter>
             <OnClickEvent>ToggleCustom12</OnClickEvent>

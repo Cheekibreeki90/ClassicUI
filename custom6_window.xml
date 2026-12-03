@@ -8,7 +8,7 @@
     <WindowTemplate>
         <Name>custom6_window</Name>
         <WindowId>custom6_window</WindowId>
-        <CloseButton>true</CloseButton>
+        <CloseButton>false</CloseButton>
         <MoveButton>false</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
@@ -17,7 +17,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>110</Width>
+        <Width>104</Width>
         <Height>16</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -28,7 +28,7 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <StatusBarDef>
+        <FullResizeImageDef>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
@@ -36,7 +36,21 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>b_bar_xp_white</TemplateName>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
+            <Width>106</Width>
+            <Height>24</Height>
+        </FullResizeImageDef>
+
+
+        <StatusBarDef>
+            <Position>
+                <X>5</X>
+                <Y>4</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>yellow_status</TemplateName>
             <AdapterName>concentration</AdapterName>
             <Width>94</Width>
         </StatusBarDef>
@@ -44,8 +58,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>34</X>
-                <Y>6</Y>
+                <X>39</X>
+                <Y>10</Y>
             </Position>
             <FontName>arial9ds</FontName>
             <Width>24</Width>
@@ -65,8 +79,8 @@
         <LabelDef>
             <ControlId>conc label</ControlId>
             <Position>
-                <X>52</X>
-                <Y>6</Y>
+                <X>57</X>
+                <Y>10</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -87,8 +101,8 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>5</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

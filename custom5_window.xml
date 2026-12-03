@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="ISO-8859-1"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>16</TitleWidth>
-        <TitleHeight>16</TitleHeight>
-        <Width>16</Width>
-        <Height>16</Height>
+        <TitleWidth>32</TitleWidth>
+        <TitleHeight>32</TitleHeight>
+        <Width>32</Width>
+        <Height>32</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -28,12 +28,30 @@
         <ContextTemplateName></ContextTemplateName>
 
 
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
+            <Width>34</Width>
+            <Height>34</Height>
+        </FullResizeImageDef>
+
+
         <ListBoxDef>
             <ControlId>PulseIcon</ControlId>
             <Position>
-                <X>0</X>
-                <Y>-6</Y>
+                <X>2</X>
+                <Y>2</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+                <CenterVertically>true</CenterVertically>
+            </Alignment>
             <Width>32</Width>
             <Height>32</Height>
             <TemplateName>listbox_pulse_s</TemplateName>

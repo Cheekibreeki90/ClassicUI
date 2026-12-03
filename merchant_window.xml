@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>230</TitleWidth>
+        <TitleWidth>280</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>230</Width>
-        <Height>298</Height>
+        <Width>280</Width>
+        <Height>420</Height>
         <ResizeableWidth>6</ResizeableWidth>
         <ResizeableHeight>6</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -43,8 +43,8 @@
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <TemplateName>_c_window_small</TemplateName>
-            <Width>230</Width>
-            <Height>300</Height>
+            <Width>280</Width>
+            <Height>420</Height>
         </FullResizeImageDef>
 
 
@@ -152,8 +152,8 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <Width>224</Width>
-            <Height>200</Height>
+            <Width>275</Width>
+            <Height>312</Height>
             <TemplateName>_c_listbox_bg</TemplateName>
             <AdapterName>merchant_page0</AdapterName>
             <Sorting>false</Sorting>
@@ -220,11 +220,12 @@
         <ButtonDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>148</X>
+                <X>40</X>
                 <Y>1</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
+                <OffsetRight>true</OffsetRight>
             </Alignment>
             <TemplateName>_c_button_large</TemplateName>
             <Label>BUY</Label>
@@ -239,6 +240,7 @@
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
+                <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
             <TemplateName>_c_button_large</TemplateName>
             <Label>SELL</Label>
@@ -248,10 +250,11 @@
         <ButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>18</X>
+                <X>40</X>
                 <Y>1</Y>
             </Position>
             <Alignment>
+                <TopLeft>true</TopLeft>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>_c_button_large</TemplateName>

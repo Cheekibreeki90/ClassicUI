@@ -17,8 +17,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>61</Width>
-        <Height>119</Height>
+        <Width>64</Width>
+        <Height>124</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -33,9 +33,9 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>dlg_background_noborder</TemplateName>
-            <Width>61</Width>
-            <Height>119</Height>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
+            <Width>64</Width>
+            <Height>124</Height>
         </FullResizeImageDef>
 
 
@@ -45,8 +45,8 @@
         <LabelDef>
             <ControlId>str</ControlId>
             <Position>
-                <X>2</X>
-                <Y>1</Y>
+                <X>4</X>
+                <Y>3</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -70,8 +70,8 @@
         <ScalarLabelDef>
             <ControlId>str_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>1</Y>
+                <X>34</X>
+                <Y>3</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -95,8 +95,8 @@
         <LabelDef>
             <ControlId>con</ControlId>
             <Position>
-                <X>2</X>
-                <Y>11</Y>
+                <X>4</X>
+                <Y>13</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -120,8 +120,8 @@
         <ScalarLabelDef>
             <ControlId>con_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>11</Y>
+                <X>34</X>
+                <Y>13</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -145,8 +145,8 @@
         <LabelDef>
             <ControlId>dex</ControlId>
             <Position>
-                <X>2</X>
-                <Y>21</Y>
+                <X>4</X>
+                <Y>23</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -170,8 +170,8 @@
         <ScalarLabelDef>
             <ControlId>dex_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>21</Y>
+                <X>34</X>
+                <Y>23</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -195,8 +195,8 @@
         <LabelDef>
             <ControlId>qui</ControlId>
             <Position>
-                <X>2</X>
-                <Y>31</Y>
+                <X>4</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -220,8 +220,8 @@
         <ScalarLabelDef>
             <ControlId>qui_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>31</Y>
+                <X>34</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -245,8 +245,8 @@
         <LabelDef>
             <ControlId>int</ControlId>
             <Position>
-                <X>2</X>
-                <Y>44</Y>
+                <X>4</X>
+                <Y>46</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -270,8 +270,8 @@
         <ScalarLabelDef>
             <ControlId>int_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>44</Y>
+                <X>34</X>
+                <Y>46</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -295,8 +295,8 @@
         <LabelDef>
             <ControlId>emp</ControlId>
             <Position>
-                <X>2</X>
-                <Y>54</Y>
+                <X>4</X>
+                <Y>56</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -320,8 +320,8 @@
         <ScalarLabelDef>
             <ControlId>emp_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>54</Y>
+                <X>34</X>
+                <Y>56</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -345,8 +345,8 @@
         <LabelDef>
             <ControlId>pie</ControlId>
             <Position>
-                <X>2</X>
-                <Y>64</Y>
+                <X>4</X>
+                <Y>66</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -370,8 +370,8 @@
         <ScalarLabelDef>
             <ControlId>pie_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>64</Y>
+                <X>34</X>
+                <Y>66</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -395,8 +395,8 @@
         <LabelDef>
             <ControlId>cha</ControlId>
             <Position>
-                <X>2</X>
-                <Y>74</Y>
+                <X>4</X>
+                <Y>76</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -420,8 +420,8 @@
         <ScalarLabelDef>
             <ControlId>cha_data</ControlId>
             <Position>
-                <X>32</X>
-                <Y>74</Y>
+                <X>34</X>
+                <Y>76</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -445,8 +445,8 @@
         <LabelDef>
             <ControlId>hp</ControlId>
             <Position>
-                <X>2</X>
-                <Y>87</Y>
+                <X>4</X>
+                <Y>89</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -469,8 +469,8 @@
         <ScalarLabelDef>
             <ControlId>hp_data</ControlId>
             <Position>
-                <X>27</X>
-                <Y>87</Y>
+                <X>29</X>
+                <Y>89</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -492,8 +492,8 @@
         <LabelDef>
             <ControlId>ws</ControlId>
             <Position>
-                <X>2</X>
-                <Y>97</Y>
+                <X>4</X>
+                <Y>99</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -516,8 +516,8 @@
         <ScalarLabelDef>
             <ControlId>ws_data</ControlId>
             <Position>
-                <X>27</X>
-                <Y>97</Y>
+                <X>29</X>
+                <Y>99</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -539,8 +539,8 @@
         <LabelDef>
             <ControlId>af</ControlId>
             <Position>
-                <X>2</X>
-                <Y>107</Y>
+                <X>4</X>
+                <Y>109</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -563,8 +563,8 @@
         <ScalarLabelDef>
             <ControlId>af_data</ControlId>
             <Position>
-                <X>27</X>
-                <Y>107</Y>
+                <X>29</X>
+                <Y>109</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

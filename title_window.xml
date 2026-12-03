@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>300</TitleWidth>
+        <TitleWidth>380</TitleWidth>
         <TitleHeight>10</TitleHeight>
-        <Width>300</Width>
-        <Height>199</Height>
+        <Width>380</Width>
+        <Height>260</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -34,8 +34,8 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>_c_window_small</TemplateName>
-            <Width>300</Width>
-            <Height>199</Height>
+            <Width>380</Width>
+            <Height>260</Height>
         </FullResizeImageDef>
 
 
@@ -45,6 +45,9 @@
                 <X>0</X>
                 <Y>3</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -64,13 +67,13 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>2</X>
-                <Y>18</Y>
+                <Y>20</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <Width>148</Width>
-            <Height>160</Height>
+            <Width>180</Width>
+            <Height>200</Height>
             <TemplateName>_c_listbox_noscroll</TemplateName>
             <AdapterName>titles_available_titles</AdapterName>
             <Sorting>false</Sorting>
@@ -86,26 +89,27 @@
         <TextAreaDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>149</X>
-                <Y>18</Y>
+                <X>187</X>
+                <Y>20</Y>
             </Position>
             <TemplateName>_c_textarea_title</TemplateName>
             <AdapterName>titles_stats</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>148</Width>
-            <Height>160</Height>
+            <Width>190</Width>
+            <Height>200</Height>
         </TextAreaDef>
 
 
         <ButtonDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>86</X>
-                <Y>180</Y>
+                <X>122</X>
+                <Y>10</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
+                <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>_c_button_large</TemplateName>
             <Label>Set Title</Label>
@@ -115,11 +119,13 @@
         <ButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>235</X>
-                <Y>180</Y>
+                <X>5</X>
+                <Y>10</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
+                <OffsetBottom>true</OffsetBottom>
+                <OffsetRight>true</OffsetRight>
             </Alignment>
             <TemplateName>_c_button_large</TemplateName>
             <Label>OK</Label>
