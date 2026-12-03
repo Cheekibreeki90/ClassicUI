@@ -31,6 +31,18 @@
         <!-- XP Window -->
 
 
+        <FullResizeImageDef>
+            <ControlId>bg</ControlId>
+            <Position>
+                <X>-6</X>
+                <Y>-6</Y>
+            </Position>
+            <TemplateName>_c_dlg_sm_notitle</TemplateName>
+            <Width>114</Width>
+            <Height>40</Height>
+        </FullResizeImageDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>59</X>
