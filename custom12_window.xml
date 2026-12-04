@@ -54,7 +54,7 @@
             <ControlId>1100</ControlId>
             <Position>
                 <X>0</X>
-                <Y>0</Y>
+                <Y>2</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -62,7 +62,7 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>ysabeau16</FontName>
+            <FontName>button_large</FontName>
             <Width>380</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>

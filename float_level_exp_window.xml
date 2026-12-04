@@ -17,8 +17,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>100</Width>
-        <Height>28</Height>
+        <Width>94</Width>
+        <Height>32</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -31,27 +31,24 @@
         <!-- XP Window -->
 
 
-        <FullResizeImageDef>
-            <ControlId>bg</ControlId>
+        <ImageAreaDef>
             <Position>
-                <X>-6</X>
-                <Y>-6</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
-            <TemplateName>_c_dlg_sm_notitle</TemplateName>
-            <Width>114</Width>
-            <Height>40</Height>
-        </FullResizeImageDef>
+            <TemplateName>_c_float_xp</TemplateName>
+        </ImageAreaDef>
 
 
         <ScalarLabelDef>
             <Position>
-                <X>59</X>
-                <Y>16</Y>
+                <X>65</X>
+                <Y>-2</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>VerdanaBoldGG11px</FontName>
+            <FontName>button_large</FontName>
             <Width>42</Width>
             <Height>14</Height>
             <MaxCharacters>999</MaxCharacters>
@@ -68,13 +65,13 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>16</X>
-                <Y>16</Y>
+                <X>3</X>
+                <Y>-2</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>VerdanaBoldGG11px</FontName>
+            <FontName>button_large</FontName>
             <Width>40</Width>
             <Height>14</Height>
             <MaxCharacters>999</MaxCharacters>
@@ -85,37 +82,37 @@
                 <A>255</A>
             </Color>
             <Adapter>stats_level</Adapter>
-            <Data>Lvl:</Data>
+            <Data>L: </Data>
         </ScalarLabelDef>
 
 
         <StatusBarDef>
             <ControlId>xp coarse</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>3</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>_witt_statusbar_xp_green</TemplateName>
+            <TemplateName>_c_exp_bubbles</TemplateName>
             <AdapterName>summary_exp_coarse</AdapterName>
-            <Width>100</Width>
+            <Width>88</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>xp fine</ControlId>
             <Position>
-                <X>0</X>
-                <Y>10</Y>
+                <X>4</X>
+                <Y>24</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>_witt_statusbar_tiny_green</TemplateName>
+            <TemplateName>_c_blue_status</TemplateName>
             <AdapterName>summary_exp_fine</AdapterName>
-            <Width>100</Width>
+            <Width>86</Width>
         </StatusBarDef>
 
 
@@ -126,8 +123,8 @@
             </Position>
             <Label></Label>
             <OnClickEvent>ToggleCustom12</OnClickEvent>
-            <Width>100</Width>
-            <Height>16</Height>
+            <Width>92</Width>
+            <Height>14</Height>
         </InvisibleButtonDef>
 
 
