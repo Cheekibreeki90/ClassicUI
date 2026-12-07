@@ -4116,7 +4116,7 @@
         <Name>tab_button</Name>
         <Height>18</Height>
         <Font>
-            <Name>button_large</Name>
+            <Name>chatfont</Name>
             <ColorNormal>
                 <R>192</R>
                 <G>192</G>
